@@ -252,6 +252,24 @@ body {
   color: var(--global-text-color-light);
 }
 
+@media (min-width: 1024px) {
+  .sidebar .author__urls .author__employer {
+    display: flex;
+    align-items: flex-start;
+    white-space: normal;
+  }
+
+  .author__employer > i {
+    flex-shrink: 0;
+    margin-top: 0.25em;
+  }
+
+  .author__employer > span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
+
 /* Footer */
 .page__footer {
   color: var(--global-text-color-light);
@@ -546,6 +564,11 @@ body {
 
 .pub__thumb:hover img {
   transform: scale(1.04);
+}
+
+.page__content .talk-list .pub__thumb,
+.archive .talk-list .pub__thumb {
+  aspect-ratio: 149 / 80;
 }
 
 .pub__venue {

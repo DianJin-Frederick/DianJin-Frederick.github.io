@@ -10,6 +10,9 @@
 main:
   - title: "Publications & Preprints"
     url: /publications/
+
+  - title: "Talks"
+    url: /talks/
   
   - title: "Tutorials"
     url: /tutorials/
