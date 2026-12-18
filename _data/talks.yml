@@ -1,3 +1,10 @@
+- title: "On the Sensitivity of the Subspace Predictor to Behavioral Perturbations"
+  event: "IEEE Conference on Decision and Control (CDC)"
+  date: "2026"
+  institution: "University of Wisconsin-Madison"
+  image: "/images/talks/cdc-2026-sensitivity.jpg"
+  slides: "/files/cdc-2026-sensitivity-slides.pdf"
+
 - title: "Learning Behavioral Subspaces for Nonlinear Control"
   event: "Preliminary Examination"
   date: "Nov 2026"
